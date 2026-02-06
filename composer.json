@@ -1,0 +1,23 @@
+{
+    "name": "hexa/hexa",
+    "description": "Custom PHP Framework",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Hexa\\App\\": "app/",
+            "Hexa\\Core\\": "core/"
+        },
+        "files": [
+            "core/Helpers.php"
+        ]
+    },
+    "authors": [
+        {
+            "name": "Akmal Raditya Wijaya",
+            "email": "shinobukocho3346@gmail.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    }
+}

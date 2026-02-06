@@ -1,0 +1,4 @@
+<div class="container">
+    <h1>Halaman {{name}}</h1>
+    <p>Selamat datang di halaman {{name}} yang dibuat otomatis oleh Verse CLI.</p>
+</div>

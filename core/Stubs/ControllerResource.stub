@@ -1,0 +1,34 @@
+<?php
+namespace Hexa\App\Controllers;
+use Hexa\Core\Controller;
+use Hexa\Core\Request;
+
+class {{name}} extends Controller {
+    public function index() {
+        // Tampilkan semua data
+    }
+
+    public function create() {
+        // Tampilkan form tambah
+    }
+
+    public function store(Request $request) {
+        // Simpan data baru
+    }
+
+    public function show($id) {
+        // Tampilkan satu data
+    }
+
+    public function edit($id) {
+        // Tampilkan form edit
+    }
+
+    public function update(Request $request, $id) {
+        // Update data
+    }
+
+    public function destroy($id) {
+        // Hapus data
+    }
+}

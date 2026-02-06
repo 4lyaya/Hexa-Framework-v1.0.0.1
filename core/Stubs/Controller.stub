@@ -1,0 +1,9 @@
+<?php
+namespace Hexa\App\Controllers;
+use Hexa\Core\Controller;
+
+class {{name}} extends Controller {
+    public function index() {
+        //
+    }
+}
