@@ -10,18 +10,27 @@
 
 <body class="bg-light">
 
-        <?php
-        $session = new \Hexa\Core\Session();
-        $successMsg = $session->getFlash('success');
-        if ($successMsg): ?>
-                    <div class="alert alert-success">
-                    <?= $successMsg ?>
-                </div>
-    <?php endif; ?>
-    <nav class="navbar navbar-dark bg-dark mb-4">
-        <div class="container">
-            <a class="navbar-brand" href="/">HEXA PRO</a>
+    <?php
+    $session = new \Hexa\Core\Session();
+    $successMsg = $session->getFlash('success');
+    if ($successMsg): ?>
+        <div class="alert alert-success">
+            <?= $successMsg ?>
         </div>
+    <?php endif; ?>
+    <nav>
+        <a href="/">Home</a>
+
+        @auth
+        <a href="/dashboard">Dashboard</a>
+        <a href="/logout">Logout</a>
+        <span>Halo, {{ $username }}!</span>
+        @endauth
+
+        @guest
+        <a href="/login">Login</a>
+        <a href="/register">Daftar</a>
+        @endguest
     </nav>
 
     <div class="container">

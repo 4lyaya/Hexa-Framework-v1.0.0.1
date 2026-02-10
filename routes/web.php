@@ -1,10 +1,15 @@
 <?php
 // routes/web.php
 
-use Hexa\App\Controllers\HomeController;
+use Hexa\Core\Route;
+use Hexa\App\Transport\Controllers\TaskController;
 
-// Pastikan ada rute untuk '/' (halaman utama)
-$app->get('/', [HomeController::class, 'index']);
+Route::get('', function () {
+    return view('welcome');
+});
 
-$app->get('/register', [\Hexa\App\Controllers\AuthController::class, 'register']);
-$app->post('/register', [\Hexa\App\Controllers\AuthController::class, 'handleRegister']);
+// Halaman Daftar Task
+Route::get('tasks', [TaskController::class, 'index']);
+
+// Halaman Simpan Task (POST)
+Route::post('tasks', [TaskController::class, 'store']);
